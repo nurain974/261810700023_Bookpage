@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PageNest | Sample Bookstore Page</title>
+  <link rel="stylesheet" href="index2.css">
+  <link rel="stylesheet" href="index2.css">
+  <style>
+    footer {
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+  <header id="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="#top" aria-label="PageNest home">
+        <span class="brand-mark" aria-hidden="true"><i class="fa-solid fa-book-open"></i></span>
+        <span class="brand-copy">
+          <h1>PageNest</h1>
+          <span class="tagline">Your imaginary corner for good books.</span>
+        </span>
+      </a>
+      <nav class="header-actions" aria-label="Main actions">
+        <button class="button button-light" id="browse-books" type="button">Browse Books</button>
+        <button class="button button-outline" id="view-offers" type="button" aria-pressed="false">View Offers</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero page-width" aria-label="PageNest">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="eyebrow-line"></span> PageNest</span>
+        <p class="hero-phrase">Your imaginary corner for good books.</p>
+      </div>
+      <figure class="hero-image">
+        <img src="https://images.pexels.com/photos/8045884/pexels-photo-8045884.jpeg?cs=srgb&dl=pexels-introspectivedsgn-8045884.jpg&fm=jpg" alt="bookshelve image">
+        <figcaption><span class="caption-dot"></span> PageNest</figcaption>
+      </figure>
+    </section>
+
+    <section class="about-section page-width" aria-labelledby="about-heading">
+      <div class="section-index">01</div>
+      <div class="about-content">
+        <h2 id="about-heading">About the Store</h2>
+        <div class="about-copy">
+          <p class="delivery-note"><span class="sparkle" aria-hidden="true">✳</span> <strong>Free delivery on your 1<sup>st</sup> order</strong></p>
+          <p>A good book is <em>always</em> a good friend.</p>
+          <p class="hindi-line"><i lang="hi-Latn">Pustak hi sachcha mitra hai</i></p>
+          <p class="practice-note"><em>This is a practice page and <strong>does not sell real books</strong>.</em></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="featured-section" id="featured-books" aria-labelledby="featured-heading">
+      <div class="page-width featured-inner">
+        <div class="section-index">02</div>
+        <div class="featured-heading-row">
+          <h2 id="featured-heading">Featured Books</h2>
+        </div>
+        <div class="book-shelf">
+          <div class="book-card">
+            <div class="book-cover cover-sage" aria-hidden="true"><span class="cover-emblem"><i class="fa-solid fa-code"></i></span><span class="cover-line"></span></div>
+            <div class="book-card-copy">
+              <h3><i class="fa-solid fa-book-open book-icon" aria-hidden="true"></i> The Little Coder</h3>
+              <p>The Little Coder</p>
+              <b class="price">₹ 199</b>
+            </div>
+          </div>
+          <div class="book-card">
+            <div class="book-cover cover-ochre" aria-hidden="true"><span class="cover-emblem"><i class="fa-solid fa-flask"></i></span><span class="cover-line"></span></div>
+            <div class="book-card-copy">
+              <h3><i class="fa-solid fa-book-open book-icon" aria-hidden="true"></i> Chemistry Made Easy</h3>
+              <p>H<sub>2</sub>SO<sub>4</sub></p>
+              <b class="price">₹ 249</b>
+            </div>
+          </div>
+          <div class="book-card">
+            <div class="book-cover cover-rose" aria-hidden="true"><span class="cover-emblem"><i class="fa-solid fa-shapes"></i></span><span class="cover-line"></span></div>
+            <div class="book-card-copy">
+              <h3 style="color: #604477;"><i class="fa-solid fa-book-open book-icon" aria-hidden="true"></i> Maths Magic</h3>
+              <p>x<sup>3</sup> + y<sup>3</sup></p>
+              <b class="price">₹ 299</b>
+            </div>
+          </div>
+        </div>
+        <div class="shelf-rule" aria-hidden="true"><span></span></div>
+      </div>
+    </section>
+
+    <section class="contact-section page-width" aria-labelledby="contact-heading">
+      <div class="section-index">03</div>
+      <div class="contact-layout">
+        <div class="contact-heading-wrap">
+          <span class="contact-ornament" aria-hidden="true"><i class="fa-regular fa-envelope"></i></span>
+          <h2 id="contact-heading">Contact</h2>
+        </div>
+        <ul class="contact-list">
+          <li><i class="fa-solid fa-envelope" aria-hidden="true"></i><span>books@example.com</span></li>
+          <li><i class="fa-solid fa-phone" aria-hidden="true"></i><span>00000 00000</span></li>
+          <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Shop No. 0</span></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner page-width">
+      <span class="footer-mark" aria-hidden="true"><i class="fa-solid fa-book-open"></i></span>
+      <p>© PageNest — practice page by Md Nurain</p>
+    </div>
+  </footer>
+  <!-- In Chrome Inspector, the external #featured-books .book-card h3 color rule is crossed out for Maths Magic because its inline color style has higher cascade priority. -->
+  <!-- A box-model edit made only in DevTools changes the live page, not index.html or style.css. Refreshing reloads the saved files, so that temporary Computed Styles edit disappears. -->
+</body>
+</html>
